@@ -1,7 +1,7 @@
 ---
 layout: member
 category: Collaborators
-image: Mbrandle.jpg
+image: Mbrandle.png
 title: Michael Brandle, MD
 permalink: 'team/Michael_Brandle'
 social:
