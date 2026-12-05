@@ -1,6 +1,6 @@
 ---
 layout: member
-category: CurrentMembers
+category: FormerMembers
 title: Xueting Tao, MS
 role: PhD student, Biostatistics
 image: Xueting.png
