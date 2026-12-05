@@ -1,6 +1,6 @@
 ---
 layout: member
-category: CurrentMembers
+category: FormerMembers
 title: Lingfeng Luo, MS
 role: PhD student, Biostatistics
 image: Lingfeng_Luo.png
