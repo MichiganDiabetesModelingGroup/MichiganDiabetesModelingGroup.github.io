@@ -2,7 +2,7 @@
 layout: member
 category: CurrentMembers
 title: Wen Ye, PhD
-image: wye.png
+image: Mbrandle.jpg
 role: Research Scientist, Biostatistics
 permalink: 'team/wye'
 social:
